@@ -2,9 +2,9 @@
 
 # Croupio
 
-### The Casino Professionals Network
+### The Venue Professionals Network
 
-Connecting casino professionals, verified employers and the global gaming industry.
+Connecting venue professionals, verified employers and the global gaming industry.
 
 🚀 Coming Soon
 
@@ -38,6 +38,6 @@ Early Development
 
 Private Preview
 
-© Voltrix Core. All rights reserved.
+2026 BonJonte(tm) All rights reserved.
 
 </div>
