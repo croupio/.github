@@ -18,7 +18,7 @@ https://croup.io
 
 Built for:
 
-🎰 Casino Operations
+🎰 Entertainment Venues
 
 🏨 Integrated Resorts
 
